@@ -1,4 +1,5 @@
 ## Saidil on HTTPS ja kasutakse muid turvalisuse norme (nt admin kataloogile on ligipääs keelatud).
+![](https://github.com/henrikromanenkov/veebiarendus/blob/master/images/pilt_16.JPG)
 
 ## Saidil on näidissisu piisavas mahus. Lehestik paistab korralik ja ei ole liigseid komponente, mida ei kasutata. Lorem, Hipster, Pirate jm Ipsum ei ole lubatud.
 Näids sisu peaks piisavalt olema.
