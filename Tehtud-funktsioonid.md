@@ -32,3 +32,4 @@
 ### Saidil on üles ühe lehe või selle osa ulatuses A-B testimine.
 
 ### Saidil on vähemalt ühe sotsiaalvõrgustiku (Twitter, Instagram, Facebook) postituste voog.
+[[/images/pilt_4.png|ALT TEXT]]
