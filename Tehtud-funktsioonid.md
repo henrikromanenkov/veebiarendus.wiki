@@ -30,5 +30,5 @@
 ### Saidil on genereeritud sobivad favicon’id (realfavicongenerator.net).
 
 ### Saidil on üles ühe lehe või selle osa ulatuses A-B testimine.
-[](images\pilt_4.png)
+
 ### Saidil on vähemalt ühe sotsiaalvõrgustiku (Twitter, Instagram, Facebook) postituste voog.
