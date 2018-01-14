@@ -3,7 +3,7 @@
 ### Saidil on näidissisu piisavas mahus. Lehestik paistab korralik ja ei ole liigseid komponente, mida ei kasutata. Lorem, Hipster, Pirate jm Ipsum ei ole lubatud.
 
 ### Saidil on kasutusel oma Post Type nt sündmus/arvustus/vms ja on olemas vastav vaade nt /uritused vms.
-[](https://github.com/henrikromanenkov/veebiarendus/blob/master/images/pilt_1.JPG)
+![](https://github.com/henrikromanenkov/veebiarendus/blob/master/images/pilt_1.JPG) On lisatud eraldi Post Type Retseptid, mille alt saab uusi retsepte postitada.
 ### Saidil saab lisada kommentaare postitustele või e-poe puhul toodetele, soovitavalt eraldi lisatud DISQUS vms, mitte sisseehitatud moodul.
 
 ### Saidil on kontaktivorm, mis kasutab spämmitõrjeks reCAPTCHA‘t või muud alternatiivi.
