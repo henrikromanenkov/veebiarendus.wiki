@@ -3,6 +3,7 @@
 
 ## Saidil on näidissisu piisavas mahus. Lehestik paistab korralik ja ei ole liigseid komponente, mida ei kasutata. Lorem, Hipster, Pirate jm Ipsum ei ole lubatud.
 Näids sisu peaks piisavalt olema.
+
 ## Saidil on kasutusel oma Post Type nt sündmus/arvustus/vms ja on olemas vastav vaade nt /uritused vms.
 On lisatud eraldi Post Type Retseptid, mille alt saab uusi retsepte postitada.
 
@@ -32,8 +33,10 @@ On lisatud eraldi Post Type Retseptid, mille alt saab uusi retsepte postitada.
 ![](https://github.com/henrikromanenkov/veebiarendus/blob/master/images/pilt_7.JPG)
 
 ## Saidil on saidikaart XML kujul (ingl sitemap).
+![](https://github.com/henrikromanenkov/veebiarendus/blob/master/images/viimane.JPG)
 
 ## Saidi kujundus töötab hästi mobiilsel seadmel.
+teemale sisseehitatud.
 
 ## Saidil on lahendatud varundamine väljaspool serverit (andmebaas ja failid).
 Varundamine toimub Google Drive'i.
