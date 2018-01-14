@@ -4,6 +4,7 @@
 Näids sisu peaks piisavalt olema.
 ## Saidil on kasutusel oma Post Type nt sündmus/arvustus/vms ja on olemas vastav vaade nt /uritused vms.
 On lisatud eraldi Post Type Retseptid, mille alt saab uusi retsepte postitada.
+
 ![](https://github.com/henrikromanenkov/veebiarendus/blob/master/images/pilt_1.JPG)
 
 ## Saidil saab lisada kommentaare postitustele või e-poe puhul toodetele, soovitavalt eraldi lisatud DISQUS vms, mitte sisseehitatud moodul.
